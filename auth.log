@@ -1,0 +1,7 @@
+Jun 03 08:12:44 web01 sshd[1027]: Failed password for admin from 192.168.1.45 port 52525 ssh2
+Jun 03 08:12:46 web01 sshd[1028]: Failed password for admin from 192.168.1.45 port 52526 ssh2
+Jun 03 08:12:49 web01 sshd[1029]: Accepted password for sara from 10.0.0.22 port 51515 ssh2
+Jun 03 08:12:51 web01 sshd[1030]: Failed password for root from 203.0.113.77 port 40022 ssh2
+Jun 03 08:12:53 web01 sshd[1031]: Failed password for admin from 192.168.1.45 port 52527 ssh2
+Jun 03 08:12:55 web01 sshd[1032]: Failed password for root from 203.0.113.77 port 40023 ssh2
+jun 03 08:12:58 web01 sshd[1033]: Failed password for invalid user test from 198.51.100.9 port 40030 ssh2
